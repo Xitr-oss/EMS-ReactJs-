@@ -1,9 +1,15 @@
 
 
 const CreateTask = () => {
+const submitHandler = (e) => {
+    e.preventDefault();
+}
+
   return (
     <div>
-        <form className='flex flex-wrap items-flex-start p-5   justify-between bg-[#1c1c1c] mt-10'>
+        <form onSubmit={()=>{
+          submitHandler()
+        }} className='flex flex-wrap items-flex-start p-5 justify-between bg-[#1c1c1c] mt-10'>
           <div className='w-1/2'>
             <div >
               <h3>Task Title</h3>
